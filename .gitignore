@@ -1,0 +1,8 @@
+# node/venv clutter
+node_modules/
+.venv/
+venv/
+__pycache__/
+# OS/editor
+.DS_Store
+Thumbs.db
